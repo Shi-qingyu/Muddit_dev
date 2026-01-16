@@ -2,10 +2,10 @@
 
 python inference_i2t.py \
   --model_path "MeissonFlow/Meissonic" \
-  --transformer_path "path/to/transformer" \
+  --transformer_path "Muddit/512" \
   --image_path "assets/COCO_val2014_000000000395.jpg" \
-  --question "What is the man doing in the image?" \
-  --resolution 1024 \
+  --question "Please describe this image concisely." \
+  --resolution 512 \
   --steps 32 \
   --cfg 1.0 \
   --device "cuda"
